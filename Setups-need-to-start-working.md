@@ -1,1 +1,1 @@
-1. Follow README.md for in the project
+1. Follow README.md in the project
